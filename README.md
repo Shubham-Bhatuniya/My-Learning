@@ -1,4 +1,4 @@
 # My-Learning
 For learning purpose only.
 </br>
-Author: Shubham Bhatuniya
+Author: Shubham Bhatuniya (Prajapati)
